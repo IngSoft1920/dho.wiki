@@ -1,4 +1,10 @@
-getHabitacionPorId: ruta:@GetMapping("/getHabitacion/{id_cliente}") se espera que el parametro se pase en la ruta, podemos cambiarlo a que sea en formato JSON lo que nos envias devuelto: HabitacionBean (tiene los siguientes atributos) private int id_habitacion; private int id_hotel; private String tipo_habitacion;
+* getHabitacionPorId: 
+ruta:@GetMapping("/getHabitacion/{id_cliente}") 
+se espera que el parametro se pase en la ruta, podemos cambiarlo a que sea en formato JSON lo que nos envias devuelto: 
+HabitacionBean (tiene los siguientes atributos) 
+private int id_habitacion; 
+private int id_hotel; 
+private String tipo_habitacion;
 
 public String getTareaPorId(@PathVariable int id_empleado) ruta:@GetMapping("/getTarea/{id_empleado}") se espera que el parametro se pase en la ruta, podemos cambiarlo a que sea en formato JSON lo que nos envias devuelto: obj.add("id_TareaLista", tarea_id);obj.add("descripcionLista", descripcion);obj.addProperty("empleado_id", id_empleado); como su nombre indica son dos listas y otro atributo creo que no necesitais mas informacion que la de su nombre
 
