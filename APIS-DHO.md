@@ -9,6 +9,7 @@
   - Recibimos: 
         {
             "id_cliente":int
+        }
 
 
 
