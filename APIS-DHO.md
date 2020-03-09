@@ -7,6 +7,7 @@
            "tipo_habitacion":String
         }
   - Recibimos: 
+
         {
             "id_cliente":int
         }
