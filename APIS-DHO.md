@@ -28,13 +28,13 @@
         }
 
 - @GetMapping("/getTarea/{id_empleado}");
-  - Recibimos:
+   - Recibimos:
 
         {
            "id_empleado": int
         }
 
-  - Devolvemos:
+   - Devolvemos:
 
         {
            "tarea_id": Int
@@ -47,7 +47,7 @@
 
 - @PostMapping("/recibirTarea") 
 
-  - Pedimos:
+   - Pedimos:
 
         {
          "id_empleado":int 
@@ -55,14 +55,14 @@
          "lugar": String
         }
     
- - Recibimos: 
+  - Recibimos: 
 
        {
          "incidencia_id"
        }
 
-@PostMapping("/recibirServicio") 
- - Pedimos:
+- @PostMapping("/recibirServicio") 
+  - Pedimos:
 
        {
         "lugar":String 
@@ -76,7 +76,7 @@
       }
 
 - @PostMapping("/recibirHotel"):
- - Recibimos:
+  - Recibimos:
 
         {
           "id":int
