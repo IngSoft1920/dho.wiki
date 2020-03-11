@@ -37,23 +37,23 @@
    - Devolvemos:
 
          {
-           "tarea_id": Int
-           "descripcion": String
-           "horaInico": Time                                                                                                   
+            "tarea_id": Int
+            "descripcion": String
+            "horaInico": Time                                                                                                   
             "horaFin": Time
             "dia": Date
-         }
+          }
 
 
 - @PostMapping("/recibirTarea") 
 
    - Pedimos:
 
-        {
-         "id_empleado":int 
-         "tipo_tarea":String
-         "lugar": String
-        }
+         {
+          "id_empleado":int 
+          "tipo_tarea":String
+          "lugar": String
+         }
     
   - Recibimos: 
 
