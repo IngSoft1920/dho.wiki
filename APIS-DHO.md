@@ -57,23 +57,23 @@
     
   - Recibimos: 
 
-       {
-         "incidencia_id"
-       }
+        {
+          "incidencia_id"
+        }
 
 - @PostMapping("/recibirServicio") 
   - Pedimos:
 
-       {
-        "lugar":String 
-        "id_servicioHotel":int
-        "fecha": Date
-        "hora": Time
-        "cliente_id":int
-        (Segun sea del restaurante o no, nos mandaran) 
-        "platos":String; String 
-        "items":Strings
-      }
+        { 
+          "lugar":String 
+          "id_servicioHotel":int
+          "fecha": Date
+          "hora": Time
+          "cliente_id":int
+          (Segun sea del restaurante o no, nos mandaran) 
+          "platos":String; String 
+          "items":Strings
+        }
 
 - @PostMapping("/recibirHotel"):
   - Recibimos:
