@@ -30,19 +30,19 @@
 - @GetMapping("/getTarea/{id_empleado}");
    - Recibimos:
 
-        {
+         {
            "id_empleado": int
-        }
+         }
 
    - Devolvemos:
 
-        {
+         {
            "tarea_id": Int
            "descripcion": String
            "horaInico": Time                                                                                                   
             "horaFin": Time
             "dia": Date
-        }
+         }
 
 
 - @PostMapping("/recibirTarea") 
