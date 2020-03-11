@@ -77,7 +77,8 @@
 
 - @PostMapping("/recibirHotel"):
      - Recibimos:
-        {
+
+       {
           "id":int
           "nombre":String
           "descripcion": String
@@ -88,7 +89,8 @@
           "habitaciones":[{ "id":int, "nombre":String, "num_disponibles":int}]
           "categorias":[{"id":int, "nombre":String}]
           "servicios": [{"id":int, "nombre":String, "precio":double, "unidad":String"}]                                                                            
-        }
+       }
+
 @GetMapping("/getServiciosHotel") 
 -edido:nada devuelto:obj.add("id_ServiciosHotel", id_ServiciosHotel);obj.add("DisponibilidaTotal", DisponibilidaTotal);son dos listas que devuelven los id_servicios y su disponibilidad respectivamente (tb vamos a devolver una lista con horas de inicio y otra con horas de fin pero tenemos que mejorarlo porq lo tenemos guardado como Time)
 ***
