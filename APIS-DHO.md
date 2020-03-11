@@ -91,8 +91,81 @@
           "servicios": [{"id":int, "nombre":String, "precio":double, "unidad":String"}]                                                                            
         }
 
-@GetMapping("/getServiciosHotel") 
--edido:nada devuelto:obj.add("id_ServiciosHotel", id_ServiciosHotel);obj.add("DisponibilidaTotal", DisponibilidaTotal);son dos listas que devuelven los id_servicios y su disponibilidad respectivamente (tb vamos a devolver una lista con horas de inicio y otra con horas de fin pero tenemos que mejorarlo porq lo tenemos guardado como Time)
-***
+- @GetMapping(/reservas)
+  - Recibimos:
 
-***
+        {
+          "id_cliente": Integer //Entendemos que para nosotros coincide "id_usuario" con el id_cliente que manejamos con CM
+         }
+
+  - Enviamos:
+//un cliente puede tener distintas estancias,(lo que vosotros llamas id_reserva), ya que un mismo cliente puede tener   reserva en distintos hoteles
+//por ello, os pasamos los campos que pedis de todas sus estancias, con ellas decidis mas adelante, cual es la estancia de la que se trata en otras 
+//peticiones
+
+        {
+
+         "id_estancia_lista": Integer[],
+         "num_hab_lista": Integer,
+         "fecha_Inicio_Lista": String[],
+         "fecha_Fin_Lista": String[],
+         "nombre_hotel_Lista":String[],
+         "is_check_in": Boolean ¿Este campo, que quiere decir, si se ha hecho el check_in de la habitacion?
+
+       }
+
+- @GetMapping(/serviciosDisponibles)
+  - Recibimos:
+
+       {
+         "nombre_hotel": String
+       } 
+
+  - Devolvemos:
+
+       {
+
+        "servicios_disponibles_id": Int[]
+        "servicios_disponibles_nombre": String[]
+       }
+
+- @GetMapping(/serviciosHoras)
+ - Recibimos:
+
+       {
+       "id_servicioHotel":Int //se consigue de los identificadores que os hemos enviado, no utilizamos el nombre pq podrian llamarse igual
+       }
+
+ - Enviamos:
+
+       {
+
+        "horas_Inicio": String
+       "hora_Fin":String
+       }
+
+- @GetMapping(/serviciosReservados)
+ - Recibimos:
+
+        {
+         "id_cliente":Integer
+         "id_estancia":Integer
+        }
+
+
+
+ - Enviamos: 
+         {
+           "servicios_reservados": String[]
+           "fecha_servicios": Date[]
+         }
+
+//un cliente, tendreis todos los servicios reservados en los distintos hoteles, estas estancias os las hemos pasado en el - @GetMapping(/reservas) 
+
+{
+
+"servicios_reservados": String[]
+
+}
+
+
