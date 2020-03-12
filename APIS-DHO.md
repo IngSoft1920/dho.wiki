@@ -117,17 +117,17 @@
 - @GetMapping(/serviciosDisponibles)
   - Recibimos:
 
-       {
+        {
          "nombre_hotel": String
-       } 
+        } 
 
   - Devolvemos:
 
-       {
+        {
 
-        "servicios_disponibles_id": Int[]
-        "servicios_disponibles_nombre": String[]
-       }
+         "servicios_disponibles_id": Int[]
+         "servicios_disponibles_nombre": String[]
+        }
 
 - @GetMapping(/serviciosHoras)
  - Recibimos:
