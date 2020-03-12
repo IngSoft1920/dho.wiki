@@ -132,17 +132,16 @@
 - @GetMapping(/serviciosHoras)
  - Recibimos:
 
-       {
-       "id_servicioHotel":Int //se consigue de los identificadores que os hemos enviado, no utilizamos el nombre pq podrian llamarse igual
-       }
+        {
+        "id_servicioHotel":Int //se consigue de los identificadores que os hemos enviado, no utilizamos el nombre pq podrian llamarse igual
+        }
 
  - Enviamos:
 
-       {
-
-        "horas_Inicio": String
-       "hora_Fin":String
-       }
+        {
+         "horas_Inicio": String
+         "hora_Fin":String
+        }
 
 - @GetMapping(/serviciosReservados)
  - Recibimos:
