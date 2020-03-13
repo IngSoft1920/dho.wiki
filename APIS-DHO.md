@@ -156,6 +156,7 @@
 
 
  - Enviamos: 
+
          {
            "servicios_reservados": String[]
            "fecha_servicios": Date[]
@@ -164,22 +165,31 @@
 //un cliente, tendreis todos los servicios reservados en los distintos hoteles, estas estancias os las hemos pasado en el 
 Recibir datos de una reserva
 - Recibimos:
-fecha_entrada
-fecha_salida
-importe
-cliente_id
-numero_acompanantes
-hotel_id
-tipo_hab_id
-Y luego una API para recibir los datos que haya del cliente:
-- Enviamos:
-reserva_id
--Recibimos:
-cliente_id
-nombre
-apellidos
-DNI
-email
-password
-nacionalidad
-telefono
+
+         {
+          "fecha_entrada"
+          "fecha_salida"
+          "importe"
+          "cliente_id"
+          "numero_acompanantes"
+          "hotel_id"
+          "tipo_hab_id"
+         }
+- Y luego una API para recibir los datos que haya del cliente:
+  - Enviamos:
+
+       {
+        "reserva_id":Int
+       }
+
+  -Recibimos:
+       {
+        "cliente_id"
+         "nombre"
+         "apellidos"
+         "DNI"
+         "email"
+         "password"
+         "nacionalidad"
+          "telefono"
+        }
