@@ -73,6 +73,8 @@
           (Segun sea del restaurante o no, nos mandaran) 
           "platos":String; String 
           "items":Strings
+          "id_reserva":Int
+          "num_personas":Int
         }
 
 - @PostMapping("/recibirHotel"):
@@ -134,13 +136,13 @@
 
         {
         "id_servicioHotel":Int //se consigue de los identificadores que os hemos enviado, no utilizamos el nombre pq podrian llamarse igual
+        "fecha_servicio": String
         }
 
  - Enviamos:
 
         {
-         "horas_Inicio": String
-         "hora_Fin":String
+         "horas_servicio":String[]
         }
 
 - @GetMapping(/serviciosReservados)
@@ -159,12 +161,5 @@
            "fecha_servicios": Date[]
          }
 
-//un cliente, tendreis todos los servicios reservados en los distintos hoteles, estas estancias os las hemos pasado en el - @GetMapping(/reservas) 
-
-{
-
-"servicios_reservados": String[]
-
-}
-
+//un cliente, tendreis todos los servicios reservados en los distintos hoteles, estas estancias os las hemos pasado en el 
 
