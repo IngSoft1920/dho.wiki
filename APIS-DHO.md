@@ -92,6 +92,7 @@
           "categorias":[{"id":int, "nombre":String}]
           "servicios": [{"id":int, "nombre":String, "precio":double, "unidad":String"}]                                                                            
         }
+//Faltaría recibir la capacidad de las habitaciones
 
 - @GetMapping(/reservas)
   - Recibimos:
