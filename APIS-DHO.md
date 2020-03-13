@@ -178,18 +178,18 @@ Recibir datos de una reserva
 - Y luego una API para recibir los datos que haya del cliente:
   - Enviamos:
 
-       {
-        "reserva_id":Int
-       }
+        {
+         "reserva_id":Int
+        }
 
   -Recibimos:
-       {
-        "cliente_id"
-         "nombre"
-         "apellidos"
-         "DNI"
-         "email"
-         "password"
-         "nacionalidad"
-          "telefono"
-        }
+        {
+         "cliente_id"
+          "nombre"
+          "apellidos"
+          "DNI"
+          "email"
+          "password"
+          "nacionalidad"
+           "telefono"
+         }
