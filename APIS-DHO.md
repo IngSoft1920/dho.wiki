@@ -182,8 +182,9 @@ Recibir datos de una reserva
          "reserva_id":Int
         }
 
-  -Recibimos:
-        {
+  - Recibimos:
+
+         {
          "cliente_id"
           "nombre"
           "apellidos"
@@ -192,4 +193,4 @@ Recibir datos de una reserva
           "password"
           "nacionalidad"
            "telefono"
-         }
+          }
