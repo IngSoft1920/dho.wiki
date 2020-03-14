@@ -163,11 +163,11 @@
            "fecha_servicios": Date[]
          }
 
-//un cliente, tendreis todos los servicios reservados en los distintos hoteles, estas estancias os las hemos pasado en el 
-Recibir datos de una reserva
-- Recibimos:
+//un cliente, tendreis todos los servicios reservados en los distintos hoteles, estas estancias os las hemos pasado en el - @PostMapping("/recibirReserva"): Recibir datos de una reserva
+ - Recibimos:
 
          {
+          "reserva_id"
           "fecha_entrada"
           "fecha_salida"
           "importe"
