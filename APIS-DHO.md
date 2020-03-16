@@ -132,38 +132,79 @@
          "servicios_disponibles_nombre": String[]
         }
 
-- @GetMapping(/serviciosHoras)
+
+- @PostMapping(/serviciosHoras)
  - Recibimos:
 
         {
-        "id_servicioHotel":Int //se consigue de los identificadores que os hemos enviado, no utilizamos el nombre pq podrian llamarse igual
-        "fecha_servicio": String
+         "id_servicioHotel":Int //se consigue de los identificadores que os hemos enviado, no utilizamos el nombre pq  podrian llamarse igual
+
         }
 
  - Enviamos:
 
         {
-         "horas_servicio":String[]
-        }
 
-- @GetMapping(/serviciosReservados)
- - Recibimos:
+         "horasDisponibles":String[] en el que el formato es hh:mm 
 
-        {
-         "id_cliente":Integer
-         "id_estancia":Integer
-        }
+         "disponibilidadHora":int[], devuelve la disponibilidad que hay en esa hora
 
+        //Hemos dicho que de momento no queriais la disponibilidad, no cojais el campo si no lo necesitais, pero 
+        //como es algo que vais a acabar necesitando ya os lo pasamos
+        
+             EJEMPLO:
+             {
+              "horasDisponibles":                                                                                             ["11:00","12:00","13:00","14:00","15:00","16:00","17:00","18:00","19:00"],"disponibilidadHora":[100,100,100,100,100,100,100,100,100]
+              }
 
-
- - Enviamos: 
-
-         {
-           "servicios_reservados": String[]
-           "fecha_servicios": Date[]
          }
 
-//un cliente, tendreis todos los servicios reservados en los distintos hoteles, estas estancias os las hemos pasado en el - @PostMapping("/recibirReserva"): Recibir datos de una reserva
+- @PostMapping(/serviciosReservados)
+ - Recibimos el id del cliente y el id de estancia:
+
+         {
+          "id_cliente": Integer,
+          "id_estancia": Integer
+         }
+
+ - Enviamos:
+
+         {
+          "fecha":String[]
+          "nombreServicio":String[]
+         }
+       //un cliente, tendreis todos los servicios reservados en los distintos hoteles, estas estancias os las hemos pasado  en el
+
+- @PostMapping("/recibirServicio")
+//Esta API va a ser para culaquier servicio que no incluya el de restaurante(ya sea enviar comida a la habitacion o reservarMesa)
+/*Vamos a generar tantas reservas del servicio como el num_perosnas, todas asociadas al mismo cliente y estancia, en un futuro se podra cambiar si se desea*/
+
+ - Recibimos:
+
+           {
+           "id_servicioHotel":int
+           "fecha": String FORMATO: YYYY-MM-DD
+          "hora": String FORMATO: HH:MM
+          "hora_salida": String FORMATO: HH:MM
+          "cliente_id":int
+          "id_reserva":Int
+          "num_personas":Int
+            }
+
+
+- @PostMapping(/informarIncidencia)
+ - Recibimos:
+            {
+              "asunto": String, FORMATO: LIMPIEZA o MANTENIMIENTO
+              "descripccion": String
+              "id_hotel":int //si no teneis esta info avisarlo y lo cambiariamos por el nombre
+              "fecha": String 
+              "hora": String  FORMATO: HH:MM
+              "lugar": String  FORMATO: De momento las incidencia solo se pueden dar en habitaciones asique el formato sera: "H"+num_habitacion ,EJEMPLO: "H49"
+            }
+
+
+- @PostMapping("/recibirReserva"): Recibir datos de una reserva
  - Recibimos:
 
          {
