@@ -194,13 +194,13 @@
 
 - @PostMapping(/informarIncidencia)
  - Recibimos:
-            {
-              "asunto": String, FORMATO: LIMPIEZA o MANTENIMIENTO
-              "descripccion": String
-              "id_hotel":int //si no teneis esta info avisarlo y lo cambiariamos por el nombre
-              "fecha": String 
-              "hora": String  FORMATO: HH:MM
-              "lugar": String  FORMATO: De momento las incidencia solo se pueden dar en habitaciones asique el formato sera: "H"+num_habitacion ,EJEMPLO: "H49"
+             {
+               "asunto": String, FORMATO: LIMPIEZA o MANTENIMIENTO
+               "descripccion": String
+               "id_hotel":int //si no teneis esta info avisarlo y lo cambiariamos por el nombre
+               "fecha": String 
+               "hora": String  FORMATO: HH:MM
+               "lugar": String  FORMATO: De momento las incidencia solo se pueden dar en habitaciones asique el formato sera: "H"+num_habitacion ,EJEMPLO: "H49"
             }
 
 
