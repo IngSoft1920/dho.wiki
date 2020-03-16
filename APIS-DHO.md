@@ -193,7 +193,8 @@
 
 
 - @PostMapping(/informarIncidencia)
- - Recibimos:
+  - Recibimos:
+
               {
                "asunto": String, FORMATO: LIMPIEZA o MANTENIMIENTO
                "descripccion": String
