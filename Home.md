@@ -1,1 +1,1 @@
-Welcome to the dho wiki!
+¡Bienvenidos a la wiki de DHO!
