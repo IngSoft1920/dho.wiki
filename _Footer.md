@@ -1,1 +1,0 @@
-[Requisitos para el tercer sprint](https://docs.google.com/document/d/16PfHmpDH4BWBS3jDQ8PFVLx6MghEOLmXQc5AZOeOv-o/edit)
