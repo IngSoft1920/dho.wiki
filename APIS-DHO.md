@@ -238,12 +238,13 @@
            "telefono"
           }
 -@PostMapping(7000/pasarServicios) pasar servicios a media noche
-   -Enviamos: {"servicios_id":[115,116,117,119],
-               "reserva_id":[108,4,4,4],                                                                
-               "id_ServicioHotel":[3,3,4,3],
-               "cliente_id":[99,99,99,99],
-               "lugar":["restaurante","restaurante","piscina","restaurante"],
-               "hora":["16:00:00","17:00:00","18:00:00","20:00:00"],
-               "tipo_servicio":["mesa","mesa","normal","mesa"],
-               "precio":[23,20,5,25]}
+   -Enviamos: 
+               > {"servicios_id":[115,116,117,119],
+>                "reserva_id":[108,4,4,4],                                                                
+>                "id_ServicioHotel":[3,3,4,3],
+>                "cliente_id":[99,99,99,99],
+>                "lugar":["restaurante","restaurante","piscina","restaurante"],
+>                "hora":["16:00:00","17:00:00","18:00:00","20:00:00"],
+>                "tipo_servicio":["mesa","mesa","normal","mesa"],
+>                "precio":[23,20,5,25]}
 
