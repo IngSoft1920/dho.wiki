@@ -248,3 +248,4 @@
 >                "tipo_servicio":["mesa","mesa","normal","mesa"],
 >                "precio":[23,20,5,25]}
 
+* @PostMapping("/eliminarHotel/{hotel_id}") API para eliminar hotel
