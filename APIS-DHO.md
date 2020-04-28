@@ -238,7 +238,7 @@
            "telefono"
           }
 * @PostMapping(7000/pasarServicios) pasar servicios a media noche
-   * Enviamos: 
+   * Enviamos: (por ejemplo)
 >                {"servicios_id":[115,116,117,119],
 >                "reserva_id":[108,4,4,4],                                                                
 >                "id_ServicioHotel":[3,3,4,3],
@@ -249,3 +249,13 @@
 >                "precio":[23,20,5,25]}
 
 * @PostMapping("/eliminarHotel/{hotel_id}") API para eliminar hotel
+
+* @PostMapping("/pasarEstanciasCheckOutCliente/{id_cliente}") pasar estancias con checkout de un cliente 
+   * Enviamos (por ejemplo)
+>                  {"reserva_id":[103,104,108],
+>                  "hotel":["New York","New York","New York"],
+>                  "habitacion_id":[103,104,702],
+>                  "fecha_inicio":["2020-04-24","2020-04-24","2020-04-20"],
+>                  "fecha_fin":["2020-05-07","2020-05-01","2020-05-24"],
+>                  "importe":[100,100,300]}
+
