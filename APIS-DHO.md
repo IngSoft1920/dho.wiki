@@ -239,7 +239,7 @@
           }
 * @PostMapping(7000/pasarServicios) pasar servicios a media noche
    * Enviamos: 
-               > {"servicios_id":[115,116,117,119],
+>                {"servicios_id":[115,116,117,119],
 >                "reserva_id":[108,4,4,4],                                                                
 >                "id_ServicioHotel":[3,3,4,3],
 >                "cliente_id":[99,99,99,99],
