@@ -18,7 +18,7 @@
   - Recibimos:
       
         {
-           "nombre_hotel": String
+           "nombre_Hotel": String
         }  
   - Devolvemos:
 
