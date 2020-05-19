@@ -66,13 +66,13 @@
 
         { 
           "lugar":String 
-          "id_servicioHotel":int
+          "id_servicio":int
           "fecha": Date
           "hora": Time
           "cliente_id":int
           "id_reserva":Int
           "num_personas":Int
-          "tipo_servicio": Int (1 si es servicio normal, 2 si es restaurante, 3 si es pedido a habitacion)
+          "tipoServicio": Int (1 si es servicio normal, 2 si es restaurante, 3 si es pedido a habitacion)
         }
 
 - @PostMapping("/recibirHotel"):
